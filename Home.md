@@ -17,3 +17,22 @@ Welcome to the splitmateez-epsilon wiki!
 # AWS Tenant
 
 https://ap-southeast-2.console.aws.amazon.com/console/home?region=ap-southeast-2#
+
+# Ownership Description
+
+- Harish - Object Detection Module
+- Kishan - Android Application
+- Arshad - AWS Environment setup and Backend server code and setup
+
+# Questions for next touchpoint
+
+[ARSHAD]
+
+1. Is it a good idea to use AWS for the project ?
+2. What would be the total length of the proposal presentation ?
+3. Is there a template of slides that we need to follow ?
+4. What exactly is being expected in the proposal presentation (apart from the points mentioned already) ?
+
+[Kishan]
+
+[Harish]
