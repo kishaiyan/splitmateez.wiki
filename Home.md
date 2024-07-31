@@ -21,7 +21,7 @@ https://ap-southeast-2.console.aws.amazon.com/console/home?region=ap-southeast-2
 # Ownership Description
 
 - Harish - Object Detection Module
-- Kishan - Android Application
+- Kishaiyan - Android Application
 - Arshad - AWS Environment setup and Backend server code and setup
 
 # Questions for next touchpoint
@@ -33,6 +33,9 @@ https://ap-southeast-2.console.aws.amazon.com/console/home?region=ap-southeast-2
 3. Is there a template of slides that we need to follow ?
 4. What exactly is being expected in the proposal presentation (apart from the points mentioned already) ?
 
-[Kishan]
+[Kishaiyan]
+1. Can we use pre-trained model to identify the person and track the person like Yolo?
+2. Few Use cases about the LLM usage in the application?
+3. How is the utility usage measured?
 
 [Harish]
