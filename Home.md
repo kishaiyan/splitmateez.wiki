@@ -46,3 +46,8 @@ https://ap-southeast-2.console.aws.amazon.com/console/home?region=ap-southeast-2
 3. How is the utility usage measured?
 
 [Harish]
+
+
+# Architecture Diagram
+
+![SystemArch](https://github.com/user-attachments/assets/562fb7b6-e4c4-4a8b-b82f-929c347c751b)
