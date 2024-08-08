@@ -24,6 +24,13 @@ https://ap-southeast-2.console.aws.amazon.com/console/home?region=ap-southeast-2
 - Kishaiyan - Android Application
 - Arshad - AWS Environment setup and Backend server code and setup
 
+# Android Application UI/UX design file:
+
+  https://www.figma.com/design/rdvp1SCzUtLGokMjgRXS7i/Splitmatez?node-id=2-45&t=ISyMwQFOYGhDBjUt-1
+
+  This figma file consists of the latest changes made to the UI/UX Design for SplitmateEz Application.
+
+
 # Questions for next touchpoint
 
 [ARSHAD]
