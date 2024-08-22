@@ -1,0 +1,1 @@
+The module of motion detection and sending the recorded frames to temp S3 has been completed.
