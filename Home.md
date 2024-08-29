@@ -55,6 +55,11 @@ https://ap-southeast-2.console.aws.amazon.com/console/home?region=ap-southeast-2
 # Architecture Diagram for object tracking
 ![Architecture of object detection](https://github.com/user-attachments/assets/dfc092d6-4045-4e70-900e-f63c3008db6a)
 
+
+
+
+
+
 #testing with rekognition
 
 
